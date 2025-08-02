@@ -1,4 +1,5 @@
 # This is a script to calculate your maximum paint charges capacity
+# after a certain amount of days
 # on https://wplace.live/
 # assuming you log in once a day and place all of your pixels
 # The droplets gained from level-ups will be ignored
